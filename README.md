@@ -12,7 +12,7 @@ This project involves cleaning and preparing the Titanic dataset.
 - `Task1.ipynb`: Preprocessing notebook
 
 ## Tools
-- pandas, numpy, scikit-learn, seaborn
+- pandas, numpy, scikit-learn, seaborn , matplotlib
 
 ## Status
 Data is clean, encoded, and standardized 
